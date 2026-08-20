@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Press Start 2P', cursive;
+  user-select: none;
+}
+
+body {
+  background-color: #050510;
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#ui-container {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  max-width: 800px;
+  padding: 0 20px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.score-board {
+  display: flex;
+  justify-content: space-between;
+  color: #00ffcc;
+  font-size: 14px;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+canvas {
+  border: 2px solid #00ffcc;
+  box-shadow: 0 0 20px rgba(0, 255, 204, 0.4);
+  background: radial-gradient(circle, #0a0a23 0%, #020208 100%);
+}
+
+.modal {
+  position: absolute;
+  background: rgba(10, 10, 30, 0.95);
+  border: 2px solid #ff0055;
+  box-shadow: 0 0 30px #ff0055;
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+  max-width: 500px;
+  color: #fff;
+  z-index: 20;
+}
+
+.modal h1 {
+  color: #ff0055;
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #ff0055;
+}
+
+.modal p {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.modal button {
+  background: #00ffcc;
+  border: none;
+  padding: 15px 30px;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 12px;
+  color: #000;
+  cursor: pointer;
+  box-shadow: 0 0 15px #00ffcc;
+  transition: 0.2s;
+}
+
+.modal button:hover {
+  background: #ff0055;
+  color: #fff;
+  box-shadow: 0 0 15px #ff0055;
+}

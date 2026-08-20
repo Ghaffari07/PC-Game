@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Space Attack - Arcade Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- UI Overlay -->
+  <div id="ui-container">
+    <div class="score-board">
+      <div>SCORE: <span id="score">0</span></div>
+      <div>HIGH SCORE: <span id="highScore">0</span></div>
+    </div>
+  </div>
+
+  <!-- Game Canvas -->
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Start / Game Over Modal -->
+  <div id="modal" class="modal">
+    <h1 id="modalTitle">CYBER ATTACK</h1>
+    <p id="modalSub">Use LEFT/RIGHT arrows or Mouse to move. SPACE or Left Click to Shoot!</p>
+    <button id="startBtn">START GAME</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
